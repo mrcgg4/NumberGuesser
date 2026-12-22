@@ -1,0 +1,48 @@
+﻿<Window x:Class="GuessTheNumber.WindowFolder.AuthWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GuessTheNumber.WindowFolder"
+        mc:Ignorable="d"
+        Title="AuthWindow" Height="450" Width="300">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Label Content="Авторизация"
+               FontSize="30"
+               VerticalAlignment="Center"
+               HorizontalAlignment="Center"/>
+        <StackPanel Grid.Row="1"
+                    Orientation="Vertical"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Margin="20">
+            <Label Content="Логин"
+                   FontSize="20" Width="250"/>
+            <TextBox x:Name="LoginTB"
+                     Height="30"
+                     />
+        </StackPanel>
+        <StackPanel Grid.Row="2"
+            Orientation="Vertical"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Margin="20">
+            <Label Content="Пароль"
+           FontSize="20" Width="250"/>
+            <TextBox x:Name="PasswordTB"
+             Height="30"
+             />
+        </StackPanel>
+        <Button x:Name="LoginBTN"
+                Margin="40"
+                Content="Авторизоваться"
+                Click="LoginBTN_Click"
+                Grid.Row="3"/>
+    </Grid>
+</Window>
