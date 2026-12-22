@@ -35,7 +35,7 @@
             Margin="20">
             <Label Content="Пароль"
            FontSize="20" Width="250"/>
-            <TextBox x:Name="PasswordTB"
+            <PasswordBox x:Name="PasswordPB"
              Height="30"
              />
         </StackPanel>

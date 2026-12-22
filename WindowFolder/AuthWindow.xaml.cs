@@ -1,4 +1,5 @@
-﻿    using System;
+﻿using GuessTheNumber.ClassFolder;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -26,7 +27,28 @@ namespace GuessTheNumber.WindowFolder
 
         private void LoginBTN_Click(object sender, RoutedEventArgs e)
         {
-
+            if (string.IsNullOrWhiteSpace(LoginTB.Text))
+            {
+                MessageBox.Show("Ошибка","Введите логин",MessageBoxButton.OK,MessageBoxImage.Error);
+                return;
+            }
+            if (string.IsNullOrWhiteSpace(PasswordPB.Password))
+            {
+                MessageBox.Show("Ошибка", "Введите пароль", MessageBoxButton.OK, MessageBoxImage.Error);
+                return;
+            }
+            
+            if (Auth.Check(LoginTB.Text,PasswordPB.Password.ToString()))
+            {
+                NumberGuesser numberGuesser = new NumberGuesser();
+                numberGuesser.Show();
+                this.Close();
+            }
+            else
+            {
+                MessageBox.Show("Ошибка", "Неверный логин или пароль", MessageBoxButton.OK, MessageBoxImage.Error);
+                return;
+            }
         }
     }
 }

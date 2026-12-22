@@ -63,6 +63,9 @@
     <Compile Include="WindowFolder\AuthWindow.xaml.cs">
       <DependentUpon>AuthWindow.xaml</DependentUpon>
     </Compile>
+    <Compile Include="WindowFolder\NumberGuesser.xaml.cs">
+      <DependentUpon>NumberGuesser.xaml</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs">
@@ -92,6 +95,10 @@
   </ItemGroup>
   <ItemGroup>
     <Page Include="WindowFolder\AuthWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="WindowFolder\NumberGuesser.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
