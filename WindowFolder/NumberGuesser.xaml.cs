@@ -38,17 +38,36 @@ namespace GuessTheNumber.WindowFolder
             game = new GameLogic(max, random.Next(1, max + 1));
             HintLBL.Content = $"Угадайте число от 1 до {max}";
             AttemptLBL.Content = "Попыток: 0";
+            GuessTB.Clear();
+            GuessBTN.IsEnabled = true;
 
 
         }
         private void StartGameBTN_Click(object sender, RoutedEventArgs e)
         {
-
+            StartGame();
         }
 
         private void GuessBTN_Click(object sender, RoutedEventArgs e)
         {
-
+            if (!int.TryParse(GuessTB.Text, out int number))
+            {
+                HintLBL.Content = $"Введите корректное число!";
+            }
+            string result = game.Guess(number);
+            AttemptLBL.Content = $"Попыток: {game.Attempts}";
+            switch (result)
+            {
+                case "Correct": HintLBL.Content = "Поздравляю! Вы угадали!";
+                    GuessBTN.IsEnabled = false;
+                    break;
+                case "Higher": HintLBL.Content = "Загаданное число больше!";
+                    break;
+                case "Lower": HintLBL.Content = "Загаданное число меньше!";
+                    break;
+                case "Invalid": HintLBL.Content = $"Введите число от 1 до {game.MaxNumber}";
+                    break;
+            }
         }
     }
 }

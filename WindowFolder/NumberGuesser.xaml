@@ -43,7 +43,9 @@
                 Click="GuessBTN_Click"
                 Grid.Row="4"
                 Content="Сделать предположение"
-                Margin="30,15"/>
+                Margin="30,15"
+                IsEnabled="False"
+                />
         <Label x:Name="AttemptLBL"
                Content="Попыток:"
                FontSize="15"
