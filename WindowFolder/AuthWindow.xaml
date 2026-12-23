@@ -5,7 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GuessTheNumber.WindowFolder"
         mc:Ignorable="d"
-        Title="AuthWindow" Height="450" Width="300">
+        Title="Авторазация" Height="450" Width="300"
+        WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition/>

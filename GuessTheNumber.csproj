@@ -59,6 +59,7 @@
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="ClassFolder\GameLogic.cs" />
     <Compile Include="ClassFolder\Users.cs" />
     <Compile Include="WindowFolder\AuthWindow.xaml.cs">
       <DependentUpon>AuthWindow.xaml</DependentUpon>
