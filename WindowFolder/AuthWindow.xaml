@@ -9,39 +9,39 @@
         WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition/>
-            <RowDefinition/>
-            <RowDefinition/>
-            <RowDefinition/>
+            <RowDefinition Height="85*"/>
+            <RowDefinition Height="132*"/>
+            <RowDefinition Height="109*"/>
+            <RowDefinition Height="109*"/>
         </Grid.RowDefinitions>
         <Label Content="Авторизация"
                FontSize="30"
                VerticalAlignment="Center"
-               HorizontalAlignment="Center"/>
+               HorizontalAlignment="Center" Height="50" Width="190"/>
         <StackPanel Grid.Row="1"
                     Orientation="Vertical"
                     HorizontalAlignment="Center"
-                    VerticalAlignment="Center"
-                    Margin="20">
+                    VerticalAlignment="Center" Height="87" Width="250">
             <Label Content="Логин"
                    FontSize="20" Width="250"/>
             <TextBox x:Name="LoginTB"
                      Height="30"
+                     Margin="10"
                      />
         </StackPanel>
         <StackPanel Grid.Row="2"
             Orientation="Vertical"
             HorizontalAlignment="Center"
-            VerticalAlignment="Center"
-            Margin="20">
+            VerticalAlignment="Center" Height="86" Width="250">
             <Label Content="Пароль"
            FontSize="20" Width="250"/>
             <PasswordBox x:Name="PasswordPB"
              Height="30"
+                         Margin="10"
              />
         </StackPanel>
         <Button x:Name="LoginBTN"
-                Margin="40"
+                Margin="40,40,40,40"
                 Content="Авторизоваться"
                 Click="LoginBTN_Click"
                 Grid.Row="3"/>
